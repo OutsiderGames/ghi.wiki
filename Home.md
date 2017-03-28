@@ -1,7 +1,7 @@
 Welcome to the ghi wiki!
 
 # 장르
-shooting과 run 사이에 rpg를 살짝 올리다.
+shooting과 run 위에 rpg를 얹다.
 ## shooting
 * 종스크롤 액션 슈팅
 * portrait 형태로 개발
@@ -17,3 +17,6 @@ shooting과 run 사이에 rpg를 살짝 올리다.
 * party 플레이 시 시너지 발생
 * 1player 1aura (공격력, 방어력, 회복, 범위증가, 전체(약간)증가 등등) cf world of warcraft
 * player 수에 따라서 보상 증가(아이템 확률 증가 or 보상 코인 증가 등등) cf diablo
+
+# 플레이 예시
+* 
